@@ -1,0 +1,104 @@
+/* === RESET DAN DASAR === */
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #ffffff;
+  color: #000;
+}
+
+header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+/* === NAVBAR === */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  background-color: #f2f2f2;
+  border-radius: 5px;
+}
+
+/* === KONTEN UTAMA === */
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 25px 40px;
+  max-width: 900px;
+  margin: 30px auto;
+  border-radius: 4px;
+}
+
+/* === GAMBAR SISI KIRI === */
+.image-placeholder {
+  width: 250px;
+  height: 250px;
+  border: 2px dashed #999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 50px;
+  font-size: 40px;
+  color: #999;
+}
+
+/* === DETAIL TRANSAKSI === */
+.transaction-details {
+  flex: 1;
+  font-size: 15px;
+}
+
+.transaction-details p {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+.transaction-details strong {
+  display: inline-block;
+  width: 150px;
+}
+
+/* === CHECKBOX === */
+.checkbox {
+  margin: 12px 0 15px 0;
+}
+
+.checkbox input[type="checkbox"] {
+  transform: scale(1.1);
+  margin-right: 5px;
+}
+
+/* === TOMBOL BAYAR === */
+.pay-btn {
+  display: inline-block;
+  background-color: #2ecc71;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.pay-btn:hover {
+  background-color: #27ae60;
+}
