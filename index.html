@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pemesanan Barang</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h2>shoping</h2>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Generate Link</a>
+    <a href="#">Transaction History</a>
+    <a href="#">Policy</a>
+    <a href="#">Logout</a>
+  </nav>
+
+  <main>
+    <section class="container">
+      <!-- Bagian Upload Gambar -->
+      <div class="image-upload">
+        <div class="image-box" id="preview-box">
+          <p>+</p>
+        </div>
+        <input type="file" id="upload" name="upload" accept="image/*">
+        <button type="button" id="uploadBtn">Upload Picture</button>
+      </div>
+
+      <div class="form-container">
+        <form action="output.php" method="post">
+          <fieldset>
+            <legend>Form Pemesanan Barang</legend>
+
+            <label>Title Here:</label>
+            <input type="text" name="title" placeholder="MacBook Air £800" required>
+
+            <label>Description:</label>
+            <textarea name="description" rows="4">Year: Model: Condition:</textarea>
+
+            <label>Account Number:</label>
+            <input type="text" name="account_number" placeholder="123-456-789-0"required>
+
+            <label>Bank:</label>
+            <select name="bank"required>
+              <option>BSI</option>
+              <option>BCA</option>
+              <option>Mandiri</option>
+              <option>BNI</option>
+            </select>
+
+            <label>Account Holder:</label>
+            <input type="text" name="account_holder" placeholder="Name Here"required>
+
+            <label>Transaction Type:</label>
+            <input type="radio" name="transaction" value="Single" > Single Transaction
+            <input type="radio" name="transaction" value="3 Person"> 3 Person Transaction
+
+          <div class="checkbox-group">
+            <input type="checkbox" name="send_phone" value="Yes" > Send to Mobile Phone <br>
+            <input type="checkbox" name="send_email" value="Yes" > Send to Email
+         
+          </div>
+
+            <label>Send to Mobile Phone:</label>
+            <input type="text" name="phone" placeholder="088-8888-8888" required>
+            <label>Send to Email:</label>
+            <input type="email" name="email" placeholder="example@mail.com, user@yahoo.com" required>
+            <button type="submit" class="submit-btn">Generate Nabr Link</button>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
