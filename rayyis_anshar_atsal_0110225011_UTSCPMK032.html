@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Menjadi Mitra</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <form class="form-mitra">
+        <fieldset>
+            <legend>Form Menjadi Mitra</legend>
+
+            <label for="nama">Nama Perusahaan/Organisasi :</label>
+            <input type="text" id="nama" name="nama" required>
+            <br>
+            <label for="bidang">Bidang Usaha :</label>
+            <select id="bidang" name="bidang">
+                <option value="perbankan" selected>Perbankan</option>
+                <option value="asuransi">Asuransi</option>
+                <option value="teknologi">Teknologi</option>
+                <option value="manufaktur">Manufaktur</option>
+                <option value="lainnya">Lainnya</option>
+            </select>
+            <br>
+            <label for="alamat">Alamat Kantor :</label>
+            <textarea id="alamat" name="alamat" rows="4" required></textarea>
+            <br>
+            <label for="kontak">Kontak Person :</label>
+            <input type="text" id="kontak" name="kontak" required>
+            <br>
+            <label for="nohp">No HP/Telpon :</label>
+            <input type="tel" id="nohp" name="nohp" required>
+            <br>
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <label for="web">Alamat Web :</label>
+            <input type="url" id="web" name="web" value="http://">
+            <br>
+            <div class="button-group">
+                <button type="submit">Daftar</button>
+                <button type="reset">Batal</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>
